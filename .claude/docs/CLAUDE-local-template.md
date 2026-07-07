@@ -7,8 +7,7 @@ This file is gitignored and will not be committed.
 # Personal Preferences
 
 ## Model Preferences
-- Prefer Opus for complex design tasks
-- Use Haiku for quick lookups and simple edits
+- All agents use `astron-code-latest` via Xfyun gateway
 
 ## Workflow Preferences
 - Always run tests after code changes
