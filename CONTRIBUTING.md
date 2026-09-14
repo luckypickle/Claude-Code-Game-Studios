@@ -28,8 +28,8 @@ These are the things that will get your PR rejected if you miss them.
 - Skills live in `.claude/skills/<name>/SKILL.md` — the subdirectory format is
   required. Flat `.md` files are silently ignored by Claude Code.
 - SKILL.md must include YAML frontmatter: `name`, `description`,
-  `argument-hint`, `allowed-tools`, and `model`
-- Model: `astron-code-latest` for all skills and agents (Xfyun gateway)
+  `argument-hint`, and `allowed-tools`
+- No model is forced on skills or agents; they inherit the session-level model
 
 **Hooks**
 - Use `grep -E` — never `grep -P` (Perl regex breaks on Windows Git Bash)

@@ -4,7 +4,6 @@ description: "Audits game assets for compliance with naming conventions, file si
 argument-hint: "[category|all]"
 user-invocable: true
 allowed-tools: Read, Glob, Grep
-model: astron-code-latest
 # Read-only diagnostic skill — no specialist agent delegation needed
 ---
 

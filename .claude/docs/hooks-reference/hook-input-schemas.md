@@ -93,7 +93,6 @@ Fired when a subagent is spawned via the Task tool.
 ```json
 {
   "agent_name": "game-designer",
-  "model": "astron-code-latest",
   "description": "Design the combat healing mechanic"
 }
 ```

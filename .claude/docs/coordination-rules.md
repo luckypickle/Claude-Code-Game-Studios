@@ -12,16 +12,11 @@
 5. **No Unilateral Cross-Domain Changes**: An agent must never modify files
    outside its designated directories without explicit delegation.
 
-## Model Tier Assignment
+## Model Assignment
 
-All skills and agents use a unified model via the Xfyun gateway:
-
-| Model ID | When to use |
-|----------|-------------|
-| `astron-code-latest` | All tasks — the Xfyun gateway routes to the appropriate backend |
-
-All skills and agents are configured with `model: astron-code-latest`. There are no
-tier distinctions under this gateway setup.
+No model is forced on agents or skills. Each agent and skill inherits the
+model configured at the session or user level, allowing teams to choose
+the model that best fits their gateway and budget.
 
 ## Subagents vs Agent Teams
 

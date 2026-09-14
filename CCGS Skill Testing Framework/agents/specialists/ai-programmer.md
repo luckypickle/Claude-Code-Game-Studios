@@ -3,7 +3,6 @@
 ## Agent Summary
 Domain: NPC behavior, state machines, pathfinding, perception systems, and AI decision-making.
 Does NOT own: player mechanics (gameplay-programmer), rendering or engine internals (engine-programmer).
-Model: `astron-code-latest`.
 No gate IDs assigned.
 
 ---
@@ -12,7 +11,6 @@ No gate IDs assigned.
 
 - [ ] `description:` field is present and domain-specific (references NPC behavior / AI systems)
 - [ ] `allowed-tools:` list includes Read, Write, Edit, Bash, Glob, Grep
-- [ ] Model is `astron-code-latest`
 - [ ] Agent definition does not claim authority over player mechanics or engine rendering
 
 ---

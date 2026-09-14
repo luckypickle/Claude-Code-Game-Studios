@@ -350,7 +350,7 @@ No files require manual merging in this release. All changes are to infrastructu
 | **Skill updates** | `/team-ui` — full UX pipeline (ux-design → ux-review → team phases) |
 | **Agent updates** | 14 specialist agents — `memory: project` added |
 | **Agent updates** | `prototyper` — `isolation: worktree` (throwaway work in isolated git branch) |
-| **Model routing** | All skills/agents use `astron-code-latest` via Xfyun gateway; tier distinctions removed |
+| **Model routing** | No model is forced on skills/agents; they inherit the session-level model |
 | **Directory CLAUDE.md** | Scaffolded `design/CLAUDE.md`, `src/CLAUDE.md`, `docs/CLAUDE.md` — path-scoped instructions for each directory |
 | **Pipeline integrity** | TR-ID stability, manifest versioning, ADR status gates, TR-ID reference not quote |
 | **GDD template** | `## Game Feel` section added (input responsiveness, animation targets, impact moments) |
@@ -527,7 +527,7 @@ The new `validate-skill-change.sh` hook reminds you to run `/skill-test` automat
 
 #### Model Routing
 
-All skills and agents use `astron-code-latest` via the Xfyun gateway. The previous Haiku/Sonnet/Opus tier system has been unified into a single model. Configuration is documented in `.claude/docs/coordination-rules.md`.
+No model is forced on skills or agents. They inherit the session-level model, so teams can choose whichever gateway and model fits their budget. Configuration is documented in `.claude/docs/coordination-rules.md`.
 
 #### Directory CLAUDE.md Files
 
@@ -637,14 +637,14 @@ is safe. Otherwise, add this block manually:
 the terminal status line:
 
 ```
-ctx: 42% | astron-code-latest | Systems Design
+ctx: 42% | Sonnet | Systems Design
 ```
 
 In Production/Polish/Release stages, it also shows the active Epic/Feature/Task
 from `production/session-state/active.md` if a `<!-- STATUS -->` block is present:
 
 ```
-ctx: 42% | astron-code-latest | Production | Combat System > Melee Combat > Hitboxes
+ctx: 42% | Sonnet | Production | Combat System > Melee Combat > Hitboxes
 ```
 
 The current stage is auto-detected from project artifacts, or can be pinned by

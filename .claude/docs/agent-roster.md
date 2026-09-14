@@ -5,7 +5,7 @@ The following agents are available. Each has a dedicated definition file in
 spans multiple domains, the coordinating agent (usually `producer` or the
 domain lead) should delegate to specialists.
 
-All agents use model `astron-code-latest` via the Xfyun gateway.
+No model is forced — agents inherit the session-level model configuration.
 
 ## Tier 1 -- Leadership Agents
 | Agent | Domain | When to Use |

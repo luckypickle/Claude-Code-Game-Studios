@@ -3,7 +3,6 @@
 ## Agent Summary
 Domain: Input remapping, text scaling, colorblind modes, screen reader support, and accessibility standards compliance (WCAG, platform certifications).
 Does NOT own: overall UX flow design (ux-designer), visual art style direction (art-director).
-Model: `astron-code-latest`.
 No gate IDs assigned.
 
 ---
@@ -12,7 +11,6 @@ No gate IDs assigned.
 
 - [ ] `description:` field is present and domain-specific (references accessibility / inclusive design / WCAG)
 - [ ] `allowed-tools:` list includes Read, Write, Edit, Bash, Glob, Grep
-- [ ] Model is `astron-code-latest`
 - [ ] Agent definition does not claim authority over UX flow or visual art style
 
 ---

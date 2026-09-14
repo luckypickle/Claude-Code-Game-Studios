@@ -15,7 +15,7 @@ Flow State, Bartle Player Types). Use whichever engine set matches your project.
 
 ### 1. Understand the Hierarchy
 
-There are three tiers of agents (all using `astron-code-latest` via Xfyun gateway):
+There are three tiers of agents (no model is forced — agents inherit the session-level model):
 
 - **Tier 1**: Directors who make high-level decisions
   - `creative-director` -- vision and creative conflict resolution

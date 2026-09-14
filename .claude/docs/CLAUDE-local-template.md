@@ -7,7 +7,7 @@ This file is gitignored and will not be committed.
 # Personal Preferences
 
 ## Model Preferences
-- All agents use `astron-code-latest` via Xfyun gateway
+- No model is forced; agents inherit the session-level model
 
 ## Workflow Preferences
 - Always run tests after code changes
